@@ -7,10 +7,12 @@ class Main {
 
   void init(){
     // create new dog objects 
-      
-
+      Dog dog1 = new Dog();
+      dog1.breed="husky"
+      dog1.age=3; 
+      dog1.name="tim";
     // make dogs bark (invoke function)
-         
+      dog1.bark();
    
     
   }
